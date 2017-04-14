@@ -1,0 +1,8 @@
+To use CSTool on Windows 10 (Pro or Enterprise required), you need to install the following dependencies:
+* [Anaconda](https://www.continuum.io/downloads#windows) (Python 3 version)
+* [Docker](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+* [GitHub Desktop](https://desktop.github.com/)
+
+Now open *Git Shell* from the Start Menu and follow the instructions from the README file, with some modifications:
+* Replace `python3` with `python`.
+* In the *create a virtual environment* step, run `./cstool-env/bin/Activate.ps1` instead of `source ./cstool-env/bin/activate`.

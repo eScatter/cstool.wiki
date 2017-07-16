@@ -5,4 +5,4 @@ To use CSTool on Windows 10 (Pro or Enterprise required), you need to install th
 
 Now open *Windows PowerShell* from the Start Menu and follow the instructions from the README file, with some modifications:
 * Replace `python3` with `python`.
-* In the *create a virtual environment* step, run `./cstool-env/bin/Activate.ps1` instead of `source ./cstool-env/bin/activate`.
+* In the *create a virtual environment* step, run `./cstool-env/Scripts/activate` instead of `source ./cstool-env/bin/activate`.
